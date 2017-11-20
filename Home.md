@@ -4,16 +4,16 @@ Welcome to the ConfigurationReader wiki!
 1. Configuration files shall consist of sets of Lua files that allow for the definition of typed configuration parameters
 2. The configuration files should allow for parameters to be defined across multiple files and allow for multiple sub trees within a table
 3. The parameters must be typed. The types currently in use within our C++ Constants file are:
-    * int
-    * unsigned int
-    * float
-    * double
-    * string
-    * char []
-    * Eigen::Vector2f
+    * `int`
+    * `unsigned int`
+    * `float`
+    * `double`
+    * `string`
+    * `char []` (C string)
+    * `Eigen::Vector2f`
 4. Macros shall be defined in C++ that allow for the declaration of new parameters
-    * This should have the rough signature of: #DeclareConfigValue key subtree_name bounds
-    * bounds are the lower and upper bounds of a parameter and should be optional. We should be able to define parameters with no bounds, with only a lower bound, only an upper bound or with both bounds
+    * This should have the rough signature of: `#DeclareConfigValue key subtree_name bounds`
+    * `bounds` are the lower and upper bounds of a parameter and should be optional. We should be able to define parameters with no bounds, with only a lower bound, only an upper bound or with both bounds
 5. A Configration Reader class shall be defined in C++
     * This class shall take a file name in its constructor, representing a configuration file
     * This class shall load the configuration parameters from the files and store them
