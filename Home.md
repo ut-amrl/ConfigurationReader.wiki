@@ -17,9 +17,8 @@ Welcome to the ConfigurationReader wiki!
          * Rough starting point: [C Macros](https://gcc.gnu.org/onlinedocs/cpp/Macros.html)
     * `bounds` are the lower and upper bounds of a parameter and should be optional. We should be able to define parameters with no bounds, with only a lower bound, only an upper bound or with both bounds
 5. A Configration Reader class shall be defined in C++
-    * This class shall take a file name in its constructor, representing a configuration file
+    * This class shall take a vector of file names in its constructor, representing a set of configuration files
     * This class shall load the configuration parameters from the files and store them
-    * The complete state of the parameters should be able to be copied from the configuration reader to elsewhere
 6. A configuration file should be able to be passed into the program as a command line parameter
     * There should be a default filename as well
     * This may need to wait to be finalized until the command line reader system has been updated, but the current system does provide the base functionality
