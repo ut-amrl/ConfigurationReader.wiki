@@ -12,7 +12,7 @@ Welcome to the ConfigurationReader wiki!
     * `char []` (C string)
     * `Eigen::Vector2f`
 4. Macros shall be defined in C++ that allow for the declaration of new parameters
-    * This should have the rough signature of: `#DeclareConfigValue key subtree_name bounds`
+    * This should have the rough signature of: `DeclareConfigValue(key, subtree_name, bounds)`
     * `bounds` are the lower and upper bounds of a parameter and should be optional. We should be able to define parameters with no bounds, with only a lower bound, only an upper bound or with both bounds
 5. A Configration Reader class shall be defined in C++
     * This class shall take a file name in its constructor, representing a configuration file
