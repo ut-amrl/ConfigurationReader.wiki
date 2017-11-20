@@ -12,14 +12,14 @@ Welcome to the ConfigurationReader wiki!
     * char []
     * Eigen::Vector2f
 4. Macros shall be defined in C++ that allow for the declaration of new parameters
-  * This should have the rough signature of: #DeclareConfigValue key subtree_name bounds
-  * bounds are the lower and upper bounds of a parameter and should be optional. We should be able to define parameters with no bounds, with only a lower bound, only an upper bound or with both bounds
+    * This should have the rough signature of: #DeclareConfigValue key subtree_name bounds
+    * bounds are the lower and upper bounds of a parameter and should be optional. We should be able to define parameters with no bounds, with only a lower bound, only an upper bound or with both bounds
 5. A Configration Reader class shall be defined in C++
-  * This class shall take a file name in its constructor, representing a configuration file
-  * This class shall load the configuration parameters from the files and store them
-  * The complete state of the parameters should be able to be copied from the configuration reader to elsewhere
+    * This class shall take a file name in its constructor, representing a configuration file
+    * This class shall load the configuration parameters from the files and store them
+    * The complete state of the parameters should be able to be copied from the configuration reader to elsewhere
 6. A configuration file should be a passed into the program as a command line parameter
-  * This may need to wait until the command line reader system has been updated
-6. The parameters should update during runtime when a configuration file has been modified
-  * A dirty flag should be added to the configuration reader such that a main function can know when it needs to be read again
-  * When this flag is triggered, the main function will then update its local copy of the parameters
+    * This may need to wait until the command line reader system has been updated
+7. The parameters should update during runtime when a configuration file has been modified
+    * A dirty flag should be added to the configuration reader such that a main function can know when it needs to be read again
+    * When this flag is triggered, the main function will then update its local copy of the parameters
