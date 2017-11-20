@@ -25,3 +25,17 @@ Welcome to the ConfigurationReader wiki!
 7. The parameters should update during runtime when a configuration file has been modified
     * A "dirty" flag should be added to the configuration reader such that a main function can know when it needs to be read again
     * When this flag is set to true, the main function will then update its local copy of the parameters
+
+Example Lua config file:
+
+```Lua
+-- Attacker sub-tree
+Attacker = {
+  aim_width = DegToRad(1.4);
+  drive_offset = Vector2(0.1, 0.2);
+};
+
+if RobotID == 1 then
+  drive_offset = Vector2(0.02, 0.03);
+end
+```
