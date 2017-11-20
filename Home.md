@@ -12,7 +12,8 @@ Welcome to the ConfigurationReader wiki!
     * `char []` (C string)
     * `Eigen::Vector2f`
 4. Macros shall be defined in C++ that allow for the declaration of new parameters
-    * This should have the rough signature of: `DeclareConfigValue(key, subtree_name, bounds)`
+    * This should have the rough macro signature of: `DeclareConfigValue(key, subtree_name, bounds)`
+         * Rough starting point: [C Macros](https://gcc.gnu.org/onlinedocs/cpp/Macros.html)
     * `bounds` are the lower and upper bounds of a parameter and should be optional. We should be able to define parameters with no bounds, with only a lower bound, only an upper bound or with both bounds
 5. A Configration Reader class shall be defined in C++
     * This class shall take a file name in its constructor, representing a configuration file
@@ -21,5 +22,5 @@ Welcome to the ConfigurationReader wiki!
 6. A configuration file should be a passed into the program as a command line parameter
     * This may need to wait to be finalized until the command line reader system has been updated, but the current system does provide the base functionality
 7. The parameters should update during runtime when a configuration file has been modified
-    * A dirty flag should be added to the configuration reader such that a main function can know when it needs to be read again
+    * A "dirty" flag should be added to the configuration reader such that a main function can know when it needs to be read again
     * When this flag is triggered, the main function will then update its local copy of the parameters
