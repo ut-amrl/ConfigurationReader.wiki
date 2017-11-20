@@ -20,9 +20,11 @@ Welcome to the ConfigurationReader wiki!
     * This class shall take a file name in its constructor, representing a configuration file
     * This class shall load the configuration parameters from the files and store them
     * The complete state of the parameters should be able to be copied from the configuration reader to elsewhere
-6. A configuration file should be a passed into the program as a command line parameter
+6. A configuration file should be able to be passed into the program as a command line parameter
+    * There should be a default filename as well
     * This may need to wait to be finalized until the command line reader system has been updated, but the current system does provide the base functionality
-7. The parameters should update during runtime when a configuration file has been modified
+7. There should be an error thrown at runtime if a parameter is not present within the configuration files.
+8. The parameters should update during runtime when a configuration file has been modified
     * A "dirty" flag should be added to the configuration reader such that a main function can know when it needs to be read again
     * When this flag is set to true, the main function will then update its local copy of the parameters
 
