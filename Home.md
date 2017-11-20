@@ -23,4 +23,4 @@ Welcome to the ConfigurationReader wiki!
     * This may need to wait to be finalized until the command line reader system has been updated, but the current system does provide the base functionality
 7. The parameters should update during runtime when a configuration file has been modified
     * A "dirty" flag should be added to the configuration reader such that a main function can know when it needs to be read again
-    * When this flag is triggered, the main function will then update its local copy of the parameters
+    * When this flag is set to true, the main function will then update its local copy of the parameters
