@@ -10,7 +10,6 @@ Welcome to the ConfigurationReader wiki!
     * `float`
     * `double`
     * `string`
-    * `char []` (C string)
     * `Eigen::Vector2f`
 4. Macros shall be defined in C++ that allow for the declaration of new parameters
     * This should have the rough macro signature of: `DeclareConfigValue(key, subtree_name, bounds)`
