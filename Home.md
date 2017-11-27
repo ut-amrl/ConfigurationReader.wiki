@@ -42,4 +42,4 @@ end
 
 Lua API starting points:
  * https://eliasdaler.wordpress.com/2014/07/18/using-lua-with-cpp-luabridge/
- *
+ * https://github.com/ThePhD/sol2
