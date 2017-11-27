@@ -39,3 +39,7 @@ if RobotID == 1 then
   drive_offset = Vector2(0.02, 0.03);
 end
 ```
+
+Lua API starting points:
+ * https://eliasdaler.wordpress.com/2014/07/18/using-lua-with-cpp-luabridge/
+ *
