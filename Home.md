@@ -1,6 +1,12 @@
 Welcome to the ConfigurationReader wiki!
 
-**Requirements**
+## Table of Contents
+* [Requirements](#requirements)
+* [Documentation](#documentation)
+  * [Importing Keys](#importing_keys)
+  * [Using Keys](#using_keys)
+
+## Requirements
 1. Configuration files shall consist of sets of Lua files that allow for the definition of typed configuration parameters
 2. The configuration files should allow for parameters to be defined across multiple files and allow for multiple sub trees within a table
     * Importing one config file into another config file is part of that goal
@@ -43,3 +49,36 @@ end
 Lua API starting points:
  * https://eliasdaler.wordpress.com/2014/07/18/using-lua-with-cpp-luabridge/
  * https://github.com/ThePhD/sol2
+
+## Documentation
+### Importing keys
+In order to use the configuration reader, you'll first need a Lua file with the appropriate variables. For example:
+```Lua
+testString = "This is a string!"
+tree = {
+  stree = {
+    number = 42;
+  };
+};
+```
+Additionally, you'll need to `#include reader.h` in your program.
+After that, you'll be able to read in variables from the Lua file into your C++ code using the macros for the supported types.
+
+The macros take the format `NEW_TYPE(key, subtree)` and the supported types are as follows:
+* Integer - `NEW_INT(key, subtree)`
+* Unsigned Integer - `NEW_UINT(key, subtree)`
+* Double - `NEW_DOUBLE(key, subtree)`
+* Float - `NEW_FLOAT(key, subtree)`
+* String - `NEW_STRING(key, subtree)`
+* Eigen::Vector2f - _implementation TBD_
+
+_If the variable doesn't have a subtree, you should use the empty string `""` in place of the subtree value_
+
+So for the above file, you could import `testString` by adding `NEW_STRING("testString", "")` to the `init()` function of the `reader.cpp` file. Additionally you should make sure the `NUM_CONFIG_VARS` constant is up to date (_details of where to add the list of keys to import from the Lua file are still TBD, but for now this is where they go_).
+
+If the key has more than one subtree, you should include all of them in the subtree string separated by `.`'s. For example `NEW_INT("number", "tree.stree")`
+
+### Using keys
+After being imported, the values are placed into a vector called `flags` which is of type `ConfigInterface`. The `ConfigInterface` type exists as a parent type of the `ConfigVar<T>` type which stores the values, key, subtrees, and bounds of the variables you import.
+
+When you'd like to use a value that you've imported you just have to use the appropriate macro. _Again, exact implementation is TBD_
