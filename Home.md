@@ -3,8 +3,8 @@ Welcome to the ConfigurationReader wiki!
 ## Table of Contents
 * [Requirements](#requirements)
 * [Documentation](#documentation)
-  * [Importing Keys](#importing_keys)
-  * [Using Keys](#using_keys)
+  * [Importing Keys](#importing-keys)
+  * [Using Keys](#using-keys)
 
 ## Requirements
 1. Configuration files shall consist of sets of Lua files that allow for the definition of typed configuration parameters
