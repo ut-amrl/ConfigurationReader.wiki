@@ -61,7 +61,7 @@ tree = {
   };
 };
 ```
-Additionally, you'll need to `#include reader.h` in your program.
+Additionally, you'll need to `#include "reader.h"` in your program.
 After that, you'll be able to read in variables from the Lua file into your C++ code using the macros for the supported types.
 
 The macros take the format `NEW_TYPE(key, subtree)` and the supported types are as follows:
