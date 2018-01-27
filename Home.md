@@ -40,7 +40,7 @@ To retrieve the value of a specific parameter simply use the global variable tha
 CFG_STRING(someString, "testString");
 int main(){ // Some main method here
   read(); // Reads in the proper value
-  cout<<CONFIG_someString<<endl; // Will print the value of testString from the lua file
+  cout << CONFIG_someString << endl; // Will print the value of testString from the lua file
   return 0;
 }
 ```
