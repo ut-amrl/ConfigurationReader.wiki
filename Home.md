@@ -26,7 +26,7 @@ The macros take the format `CFG_TYPE(name, key)` where `name` is plaintext that 
 * Double - `CFG_DOUBLE(name, key)`
 * Float - `CFG_FLOAT(name, key)`
 * String - `CFG_STRING(name, key)`
-* Eigen::Vector2f - _implementation TBD_
+* Eigen::Vector2f - `CFG_VECTOR2F(name, key)`
 
 So for the above file, you could import `testString` by adding `CFG_STRING(someString, "testString")` to the top of the `reader.cpp` file.
 
