@@ -8,6 +8,7 @@ Welcome to the ConfigurationReader wiki!
 * [Implementation Specifics](#implementation-specifics)
   * [Reader](#reader)
   * [Configuration Interface](#configuration-interface)
+  * [Configuration Types](#configuration-types)
 
 ## Usage
 ### Importing parameters
