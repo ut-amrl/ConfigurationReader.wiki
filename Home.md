@@ -50,10 +50,11 @@ CFG_STRING(someString, "testString");
 
 // In your main.cc
 #include reader.h
-int main(){ // Some main method here
+int main(){
   std::vector<string> files;
   files.push_back("myfile.lua");
   configuration_reader::CreateDaemon(files); // Spawns a new thread to read in the values in the background
+  // You can do something else here and the thread will continue to watch and update the value of CONFIG_someString
   std::cout << configuration_reader::CONFIG_someString << std::endl; // Will print the value of testString from the lua file
   return 0;
 }
