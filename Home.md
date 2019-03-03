@@ -39,7 +39,7 @@ Additionally you'll need to include a forward declaration for `someString` in th
 If the key has more than one subtree, you should include all of them in the `key` string separated by `.`'s. For example `CFG_INT(someNum, "tree.stree.number")`
 
 ### Using parameters
-To retrieve the value of a specific parameter simply use the global variable that has been created for you. The variable will have the name you specified in the macro `CFG_TYPE(name, key)` with the characters `CONFIG_` appended to it. Below you can see a small code snippet that puts it all together. Additional detail can be found in the example [main.cc](https://github.com/umass-amrl/ConfigurationReader/wiki/Example-main.cc) file.
+To retrieve the value of a specific parameter simply use the global variable that has been created for you. The variable will have the name you specified in the macro `CFG_TYPE(name, key)` with the characters `CONFIG_` appended to it. Below you can see a small code snippet that puts it all together. Additional detail can be found in the example [main.cpp](https://github.com/umass-amrl/ConfigurationReader/blob/master/main.cpp) file.
 
 ```C++
 // In reader.h
